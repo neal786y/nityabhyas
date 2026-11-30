@@ -1,6 +1,6 @@
 # Nityabhyas website
 
-Live at **https://neal786y.github.io/nityabhyas/** (GitHub Pages).
+Live at **https://nityabhyas.in/** (GitHub Pages with a custom domain; the old https://neal786y.github.io/nityabhyas/ addresses redirect).
 
 Product website for **Nityabhyas**, the daily aptitude-practice app (English and Hindi). Static HTML on GitHub Pages: no build step, no dependencies, no tracking.
 
@@ -31,7 +31,7 @@ The app's design system (Rozabhyas repo, `docs/DESIGN.md`): the *Jamun* palette 
 
 ## Check every link
 ```
-python3 tools/linkcheck.py https://neal786y.github.io/nityabhyas    # after each push (exit 1 = broken links)
+python3 tools/linkcheck.py https://nityabhyas.in    # after each push (exit 1 = broken links)
 ```
 
 ## Preview locally
@@ -53,8 +53,10 @@ All links are relative (written by `tools/sync.py`), so the same files work at `
 
 **Never rename this repo or the GitHub account:** released app versions link to `https://neal786y.github.io/nityabhyas/privacy`, `/terms` and `/support`.
 
-### Moving to a custom domain later
-1. Buy the domain; at the registrar add `CNAME www → neal786y.github.io` and the four GitHub Pages `A`/`AAAA` records for the bare domain.
-2. Set `SITE` in `tools/sync.py` to `https://www.<domain>`, run `python3 tools/sync.py`, add a `CNAME` file with `www.<domain>`, push.
-3. Settings → Pages: set the custom domain, then **Enforce HTTPS**.
-GitHub then redirects every old `github.io/nityabhyas/...` address (path included) to the domain, so old app versions keep working.
+### Custom domain: nityabhyas.in (same setup as ankoo.in)
+- **Registrar:** GoDaddy, DNSSEC off; nameservers point to Cloudflare.
+- **DNS (Cloudflare, Free plan):** 4 × `A @` 185.199.108–111.153, 4 × `AAAA @` 2606:50c0:8000–8003::153, `CNAME www → neal786y.github.io`. All **DNS only** (grey cloud); proxied records stop GitHub from issuing the HTTPS certificate.
+- **Repo:** the `CNAME` file holds `nityabhyas.in`, and `SITE` in `tools/sync.py` is `https://nityabhyas.in`. `www.nityabhyas.in` redirects to the bare domain.
+- **Pages:** custom domain `nityabhyas.in`, HTTPS enforced (`gh api -X PUT repos/neal786y/nityabhyas/pages -F https_enforced=true` once the certificate is approved).
+- **Email:** Cloudflare Email Routing `support@nityabhyas.in` → the owner's Gmail. SPF `v=spf1 include:_spf.mx.cloudflare.net include:_spf.google.com ~all` (one record), DMARC `p=none`. Replies are sent from Gmail "Send mail as".
+- GitHub redirects every old `github.io/nityabhyas/...` address (path included) to the domain, so old app versions keep working.

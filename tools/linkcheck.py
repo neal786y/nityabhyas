@@ -2,7 +2,7 @@
 """Crawls the site from its English and Hindi home pages and checks every href/src on every page,
 including #fragments (the section must exist on the target page). Standard library only.
 
-    python3 tools/linkcheck.py https://neal786y.github.io/nityabhyas      # the live site
+    python3 tools/linkcheck.py https://nityabhyas.in                     # the live site
     python3 tools/linkcheck.py http://127.0.0.1:8766/nityabhyas            # a local copy served from a sub-folder
 
 Exits 1 when anything is broken. Links to Google Play are skipped (the listing is private until release)."""

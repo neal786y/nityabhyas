@@ -19,7 +19,7 @@ import sys
 # The public address. GitHub Pages (project site) until a domain is bought; then change this one line,
 # add a CNAME file and set the domain in Settings → Pages. GitHub redirects the old github.io addresses
 # (path included) to the domain, so links already inside the app keep working. Never rename the repo.
-SITE = "https://neal786y.github.io/nityabhyas"
+SITE = "https://nityabhyas.in"
 BASE = re.sub(r"^https?://[^/]+", "", SITE)  # "/nityabhyas" on github.io, "" on a custom domain
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
