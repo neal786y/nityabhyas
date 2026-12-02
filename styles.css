@@ -283,3 +283,7 @@ p { margin: 0 0 1em; }
 .not-found .code { font-size: clamp(72px, 14vw, 140px); font-weight: 800; line-height: 1; color: var(--primary); margin: 0 0 8px; }
 .not-found .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 28px; }
 .placeholder { background: var(--reward-bg); color: var(--reward-ink); border-radius: 6px; padding: 0 6px; font-weight: 700; }
+
+/* Launch announcement (3 Dec 2026): a pill above the hero headline. */
+.hero .launch-pill { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 16px; padding: 6px 14px; border-radius: var(--radius-pill); background: color-mix(in srgb, var(--progress) 18%, transparent); border: 1px solid color-mix(in srgb, var(--progress) 60%, transparent); color: var(--on-hero); font-size: 15px; font-weight: 700; letter-spacing: .02em; }
+.hero .launch-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--progress); }
