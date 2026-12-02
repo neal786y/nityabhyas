@@ -12,6 +12,7 @@ Product website for **Nityabhyas**, the daily aptitude-practice app (English and
 | `privacy.html` | `hi/privacy.html` | Privacy policy (Play and the app link here: never rename) |
 | `terms.html` | `hi/terms.html` | Terms of use (the app links here: never rename) |
 | `404.html` | – | One bilingual "not found" page for the whole site |
+| `app/index.html` | – | Short address **nityabhyas.in/app**: redirects to the Play listing (`utm_source=website`, `utm_medium=shortlink`). Used on statuses and print; not a page (skipped by `sync.py`, `noindex`) |
 
 Public addresses drop `.html` (`/privacy`, `/hi/terms`); GitHub Pages serves the file at both.
 
