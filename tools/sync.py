@@ -24,7 +24,7 @@ BASE = re.sub(r"^https?://[^/]+", "", SITE)  # "/nityabhyas" on github.io, "" on
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PARTIALS = ROOT / "tools" / "partials"
-SKIP_DIRS = {"tools", "images", "fonts", "app", ".git", ".github"}  # app/: short-link redirect, not a page
+SKIP_DIRS = {"tools", "images", "fonts", "app", "go", ".git", ".github"}  # app/, go/: short-link redirects, not pages
 BLOCKS = ("head", "header", "footer")
 
 

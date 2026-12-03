@@ -13,6 +13,7 @@ Product website for **Nityabhyas**, the daily aptitude-practice app (English and
 | `terms.html` | `hi/terms.html` | Terms of use (the app links here: never rename) |
 | `404.html` | – | One bilingual "not found" page for the whole site |
 | `app/index.html` | – | Short address **nityabhyas.in/app**: redirects to the Play listing (`utm_source=website`, `utm_medium=shortlink`). Used on statuses and print; not a page (skipped by `sync.py`, `noindex`) |
+| `go/<ig\|yt\|wa\|in\|college>/index.html` | – | Tracked short links (MARKETING_PLAN §6): Instagram, YouTube Shorts, WhatsApp, LinkedIn, colleges. Each sends to Play with its own `utm_source`, so Play Console shows installs per channel. For a creator, copy one to `go/c-<handle>/` and set `utm_source=creator`, `utm_medium=<handle>`. Same rules as `app/` |
 
 Public addresses drop `.html` (`/privacy`, `/hi/terms`); GitHub Pages serves the file at both.
 
