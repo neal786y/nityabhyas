@@ -25,9 +25,9 @@
   <link rel="icon" href="images/icon-32.png" sizes="32x32" type="image/png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="fonts/mukta-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <script src="theme.js"></script>
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=1.1">
+  <script src="theme.js?v=1.1"></script>
+  <script src="script.js?v=1.1" defer></script>
   <!-- /@head -->
   <title>Nityabhyas – 15-minute daily aptitude practice for SSC, banking, railway and placement exams</title>
   <meta name="description" content="Fresh aptitude questions every day with step-by-step explanations, a Speed Maths Gym and pattern-based mock tests. English and Hindi. Works offline.">
@@ -61,6 +61,7 @@
         <a href="./#exams">Exams</a>
         <a href="./#pricing">Pricing</a>
         <a href="support.html">Help</a>
+        <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.neal786y.nityabhyas&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dheader%26utm_campaign%3Dlaunch">Get the app</a>
         <button class="nav-theme theme-toggle" type="button" aria-pressed="false">Dark theme</button>
       </nav>
       <div class="tools">
@@ -88,56 +89,72 @@
           <h1>15 minutes of aptitude practice a day.</h1>
           <p class="tagline-hi" lang="hi">रोज़ 15 मिनट का अभ्यास</p>
           <p class="lead">Fresh questions every day in quant, reasoning, verbal ability and speed maths, each with a step-by-step explanation. In English or Hindi.</p>
-          <ul class="chips" aria-label="Exams">
-            <li>SSC</li><li>Banking</li><li>Railways</li><li>Campus placements</li>
-          </ul>
           <div class="cta">
             <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.neal786y.nityabhyas&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhome%26utm_campaign%3Dlaunch"><img src="images/google-play-badge.png" alt="Get it on Google Play" width="646" height="250"></a>
             <p class="cta-note"><span>English &amp; हिंदी</span> · <span>Works offline</span> · <span>Free to start</span></p>
           </div>
+          <ul class="chips" aria-label="Exams">
+            <li>SSC</li><li>Banking</li><li>Railways</li><li>Campus placements</li>
+          </ul>
         </div>
-        <div class="phones">
-          <div class="phone"><img src="images/shots/en/home.jpg" alt="Home screen: today's practice, streak and free questions left" width="540" height="960" fetchpriority="high"></div>
-          <div class="phone phone--back"><img src="images/shots/en/practice.jpg" alt="A practice question with its step-by-step solution" width="540" height="960"></div>
+        <div class="stage" aria-label="App screens">
+          <div class="phone p-left"><img src="images/shots/en/practice.jpg" alt="A practice question: the right answer, your answer and the likely mistake" width="540" height="960"></div>
+          <div class="phone p-main"><img src="images/shots/en/home.jpg" alt="Home screen: today's practice, streak and free questions left" width="540" height="960" fetchpriority="high"></div>
+          <div class="phone p-right"><img src="images/shots/en/speed-gym.jpg" alt="Speed Maths Gym: a 60-second drill with level and score" width="540" height="960"></div>
         </div>
       </div>
     </section>
 
+    <div class="stats wrap reveal">
+      <ul>
+        <li><b class="tnum">59</b><span>topics</span></li>
+        <li><b class="tnum">11</b><span>speed drills</span></li>
+        <li><b class="tnum">2,000+</b><span>GK &amp; formula cards</span></li>
+        <li><b>Offline</b><span>practice without internet</span></li>
+      </ul>
+    </div>
+
     <section class="section" id="features" aria-labelledby="features-title">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-head reveal">
           <span class="eyebrow">Why it works</span>
           <h2 id="features-title">A little every day, the right questions each time</h2>
           <p class="lead">Short daily practice that adapts to you, so the time goes where it counts.</p>
         </div>
-        <div class="grid grid--3">
-          <article class="card">
-            <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></div>
+        <div class="bento">
+          <article class="card feat-speed reveal">
+            <div>
+              <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></div>
+              <h3>Built for speed</h3>
+              <p>Every question is timed. The Speed Maths Gym trains calculation with 60-second drills: tables, squares, percentages and more.</p>
+            </div>
+            <div class="peek"><img src="images/shots/en/speed-gym.jpg" alt="" width="540" height="960" loading="lazy"></div>
+          </article>
+          <article class="card reveal">
+            <div class="tile tile--quant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></div>
             <h3>Fresh questions every day</h3>
             <p>Questions are generated from carefully checked patterns, so you never run out and never just memorise a fixed bank. Every answer has a step-by-step explanation.</p>
           </article>
-          <article class="card">
-            <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
+          <article class="card reveal">
+            <div class="tile tile--reason"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
             <h3>Adapts to you</h3>
             <p>A skill rating for each topic decides what you practise next, weakest first. Mistakes come back for review at the right time.</p>
           </article>
-          <article class="card">
-            <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></div>
-            <h3>Built for speed</h3>
-            <p>Every question is timed. The Speed Maths Gym trains calculation with 60-second drills: tables, squares, percentages and more.</p>
+          <article class="card feat-mock reveal">
+            <div>
+              <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+              <h3>Pattern-based mock tests</h3>
+              <p>Timed mock and sectional tests in a computer-based-test layout, following the published exam patterns. Results show accuracy, speed and what to work on.</p>
+            </div>
+            <div class="peek"><img src="images/shots/en/mock-test.jpg" alt="" width="540" height="960" loading="lazy"></div>
           </article>
-          <article class="card">
-            <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
-            <h3>Pattern-based mock tests</h3>
-            <p>Timed mock and sectional tests in a computer-based-test layout, following the published exam patterns. Results show accuracy, speed and what to work on.</p>
-          </article>
-          <article class="card">
-            <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="14" height="15" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg></div>
+          <article class="card reveal">
+            <div class="tile tile--gk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="14" height="15" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg></div>
             <h3>GK and formula cards</h3>
             <p>Short cards for general awareness and formulas, scheduled so they stay in your memory.</p>
           </article>
-          <article class="card">
-            <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 5 3 8 6 9M11 5c-1 4-4 7-7 8"/><path d="M13 21l4-9 4 9M14.5 18h5"/></svg></div>
+          <article class="card feat-wide reveal">
+            <div class="tile tile--verbal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 5 3 8 6 9M11 5c-1 4-4 7-7 8"/><path d="M13 21l4-9 4 9M14.5 18h5"/></svg></div>
             <h3>Hindi, English and offline</h3>
             <p>The whole app, questions and explanations work in either language. Practice, tests and results work with no internet.</p>
           </article>
@@ -147,7 +164,7 @@
 
     <section class="section section--alt" aria-labelledby="how-title">
       <div class="wrap steps">
-        <div>
+        <div class="reveal">
           <span class="eyebrow">How it works</span>
           <h2 id="how-title">Ready in two minutes, then 15 a day</h2>
           <ol>
@@ -156,37 +173,42 @@
             <li><div><h3>Practise daily and keep your streak</h3><p>Today's questions mix new topics with the ones that need work. Track progress, then try a mock test.</p></div></li>
           </ol>
         </div>
-        <div class="phones">
-          <div class="phone"><img src="images/shots/en/speed-gym.jpg" alt="Speed Maths Gym: a 60-second drill with level and score" width="540" height="960" loading="lazy"></div>
-          <div class="phone phone--back"><img src="images/shots/en/mock-test.jpg" alt="A mock test in a computer-based-test layout with a question palette" width="540" height="960" loading="lazy"></div>
+        <div class="stage reveal" aria-label="App screens">
+          <div class="phone p-left"><img src="images/shots/en/onboarding.jpg" alt="Setup: choose English or Hindi" width="540" height="960" loading="lazy"></div>
+          <div class="phone p-main"><img src="images/shots/en/progress.jpg" alt="Progress with weekly accuracy and questions answered" width="540" height="960" loading="lazy"></div>
+          <div class="phone p-right"><img src="images/shots/en/results.jpg" alt="Test result with marks, accuracy and time" width="540" height="960" loading="lazy"></div>
         </div>
       </div>
     </section>
 
     <section class="section" id="exams" aria-labelledby="exams-title">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-head reveal">
           <span class="eyebrow">Exams</span>
           <h2 id="exams-title">Practise for the exam you're taking</h2>
           <p class="lead">Mock and sectional tests follow each exam's published pattern: sections, marking and timing.</p>
         </div>
         <div class="grid grid--4">
-          <article class="card exam">
+          <article class="card exam reveal">
+            <div class="tile tile--quant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6"/></svg></div>
             <h3>SSC</h3>
             <p>Quantitative aptitude, reasoning, English and general awareness.</p>
             <ul><li>SSC CGL Tier 1 pattern mock</li><li>SSC CHSL Tier 1 pattern mock</li></ul>
           </article>
-          <article class="card exam">
+          <article class="card exam reveal">
+            <div class="tile tile--reason"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M3 11h18M7 16h3"/></svg></div>
             <h3>Banking</h3>
             <p>Quant, reasoning and English, including data interpretation sets.</p>
             <ul><li>Bank PO prelims pattern mock</li><li>Bank Clerk prelims pattern mock</li></ul>
           </article>
-          <article class="card exam">
+          <article class="card exam reveal">
+            <div class="tile tile--gk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l-2-4M15 21l2-4M9 14h.01M15 14h.01"/></svg></div>
             <h3>Railways</h3>
             <p>Mathematics, general intelligence and general awareness.</p>
             <ul><li>RRB NTPC CBT 1 pattern mock</li></ul>
           </article>
-          <article class="card exam">
+          <article class="card exam reveal">
+            <div class="tile tile--verbal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
             <h3>Campus placements</h3>
             <p>Aptitude rounds of on-campus and off-campus hiring.</p>
             <ul><li>Campus foundation pattern mock</li><li>IT services placement pattern mock</li></ul>
@@ -198,60 +220,74 @@
 
     <section class="section section--alt" id="pricing" aria-labelledby="pricing-title">
       <div class="wrap">
-        <div class="section-head center">
+        <div class="section-head center reveal">
           <span class="eyebrow">Free and Pro</span>
           <h2 id="pricing-title">Start free. Go Pro when you want more.</h2>
         </div>
         <div class="plans">
-          <article class="plan">
+          <article class="plan reveal">
             <h3>Free</h3>
             <p class="price tnum">₹0</p>
             <p class="price-note">Everything you need to build a daily habit.</p>
             <ul class="checks">
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>15 questions a day across all topics, easy and medium</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Step-by-step explanation for every question</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>3 speed drills and 20 cards a day</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>1 sectional test a week and 1 mock test per track to try</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>15 questions a day across all topics, easy and medium</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Step-by-step explanation for every question</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>3 speed drills and 20 cards a day</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>1 sectional test a week and 1 mock test per track to try</span></li>
             </ul>
             <a class="btn btn--secondary" href="https://play.google.com/store/apps/details?id=com.neal786y.nityabhyas&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhome%26utm_campaign%3Dlaunch">Get the app</a>
           </article>
-          <article class="plan plan--pro">
-            <h3>Nityabhyas Pro <span class="reward-pill">₹49 first month</span></h3>
+          <article class="plan plan--pro reveal">
+            <h3>Nityabhyas Pro <span class="pro-pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 7l4.5 4L12 4l4.5 7L21 7l-2 12H5L3 7z"/></svg>₹49 first month</span></h3>
             <p class="price tnum">₹99 <small>/ month</small></p>
             <p class="price-note">New subscribers pay ₹49 for the first month, then ₹99 a month.</p>
             <ul class="checks">
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Unlimited practice at every level, including hard</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Shortcut methods on every solution</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Unlimited mock and sectional tests, drills and cards</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Full history, speed analysis and predicted readiness</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Unlimited practice at every level, including hard</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Shortcut methods on every solution</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Unlimited mock and sectional tests, drills and cards</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Full history, speed analysis and predicted readiness</span></li>
             </ul>
-            <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.neal786y.nityabhyas&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhome%26utm_campaign%3Dlaunch">Start with ₹49</a>
+            <a class="btn btn--gold" href="https://play.google.com/store/apps/details?id=com.neal786y.nityabhyas&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhome%26utm_campaign%3Dlaunch"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 7l4.5 4L12 4l4.5 7L21 7l-2 12H5L3 7z"/></svg>Start with ₹49</a>
             <p class="fine">Renews monthly through Google Play. Cancel any time in Google Play; Pro stays until the end of the paid month.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="shots-title">
+    <section class="section section--dusk" aria-labelledby="shots-title">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-head reveal">
           <span class="eyebrow">Inside the app</span>
           <h2 id="shots-title">See it for yourself</h2>
         </div>
-        <div class="shots" tabindex="0" role="region" aria-label="App screenshots, scroll sideways">
-          <figure><div class="phone"><img src="images/shots/en/home.jpg" alt="Home with today's practice and streak" width="540" height="960" loading="lazy"></div><figcaption>Today's practice</figcaption></figure>
-          <figure><div class="phone"><img src="images/shots/en/practice.jpg" alt="Practice question with explanation" width="540" height="960" loading="lazy"></div><figcaption>Step-by-step solutions</figcaption></figure>
-          <figure><div class="phone"><img src="images/shots/en/speed-gym.jpg" alt="Speed Maths Gym drill" width="540" height="960" loading="lazy"></div><figcaption>Speed Maths Gym</figcaption></figure>
-          <figure><div class="phone"><img src="images/shots/en/mock-test.jpg" alt="Mock test with question palette" width="540" height="960" loading="lazy"></div><figcaption>Pattern-based mocks</figcaption></figure>
-          <figure><div class="phone"><img src="images/shots/en/results.jpg" alt="Test result with marks, accuracy and time" width="540" height="960" loading="lazy"></div><figcaption>Detailed results</figcaption></figure>
-          <figure><div class="phone"><img src="images/shots/en/progress.jpg" alt="Progress with streak and topic strength" width="540" height="960" loading="lazy"></div><figcaption>Your progress</figcaption></figure>
+        <div class="tour reveal">
+          <div class="tour-tabs" role="tablist" aria-label="App screens">
+            <button type="button" role="tab" id="tour-t0" aria-controls="tour-p" aria-selected="true"><span class="ic ic--quant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></span>Today's practice</button>
+            <button type="button" role="tab" id="tour-t1" aria-controls="tour-p" aria-selected="false" tabindex="-1"><span class="ic ic--verbal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z"/></svg></span>Step-by-step solutions</button>
+            <button type="button" role="tab" id="tour-t2" aria-controls="tour-p" aria-selected="false" tabindex="-1"><span class="ic ic--reason"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span>Speed Maths Gym</button>
+            <button type="button" role="tab" id="tour-t3" aria-controls="tour-p" aria-selected="false" tabindex="-1"><span class="ic ic--gk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span>Pattern-based mocks</button>
+            <button type="button" role="tab" id="tour-t4" aria-controls="tour-p" aria-selected="false" tabindex="-1"><span class="ic ic--quant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></span>Detailed results</button>
+            <button type="button" role="tab" id="tour-t5" aria-controls="tour-p" aria-selected="false" tabindex="-1"><span class="ic ic--reason"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>Your progress</button>
+            <button type="button" role="tab" id="tour-t6" aria-controls="tour-p" aria-selected="false" tabindex="-1"><span class="ic ic--verbal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg></span>GK and formula cards</button>
+          </div>
+          <div class="tour-stage" id="tour-p" role="tabpanel" aria-labelledby="tour-t0">
+            <div class="phone tour-phone">
+              <img class="on" src="images/shots/en/home.jpg" alt="Home with today's practice and streak" width="540" height="960">
+              <img src="images/shots/en/practice.jpg" alt="Practice question with the likely mistake" width="540" height="960" loading="lazy">
+              <img src="images/shots/en/speed-gym.jpg" alt="Speed Maths Gym drill" width="540" height="960" loading="lazy">
+              <img src="images/shots/en/mock-test.jpg" alt="Mock test with question palette" width="540" height="960" loading="lazy">
+              <img src="images/shots/en/results.jpg" alt="Test result with marks, accuracy and time" width="540" height="960" loading="lazy">
+              <img src="images/shots/en/progress.jpg" alt="Progress with weekly accuracy and questions answered" width="540" height="960" loading="lazy">
+              <img src="images/shots/en/cards.jpg" alt="GK and formula cards" width="540" height="960" loading="lazy">
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="section section--alt" aria-labelledby="faq-title">
       <div class="wrap">
-        <div class="section-head center">
+        <div class="section-head center reveal">
           <span class="eyebrow">Questions</span>
           <h2 id="faq-title">Frequently asked</h2>
         </div>
@@ -273,8 +309,8 @@
           <h2 id="about-title">Made for steady preparation</h2>
           <p class="lead">Nityabhyas means "daily practice". It's built for students and job seekers across India who prepare alongside college or work: short, focused sessions in the language they're comfortable with, on any Android phone, even without internet. No ads, no fake promises – just practice that adapts and explanations that teach.</p>
         </div>
-        <div class="cta-band">
-          <img class="icon" src="images/app_logo.svg" alt="" width="88" height="88">
+        <div class="cta-band reveal">
+          <div class="glass"><img class="icon" src="images/app_logo.svg" alt="" width="76" height="76"></div>
           <div>
             <h2>Start your streak today</h2>
             <p>Free to download. 15 minutes a day, in English or Hindi.</p>
