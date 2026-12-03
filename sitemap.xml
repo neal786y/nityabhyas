@@ -1,12 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://nityabhyas.in/bank</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/bank"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/bank"/>
+  </url>
+  <url><loc>https://nityabhyas.in/hi/bank</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/bank"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/bank"/>
+  </url>
   <url><loc>https://nityabhyas.in/hi/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/"/>
   </url>
+  <url><loc>https://nityabhyas.in/hi/placement</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/placement"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/placement"/>
+  </url>
   <url><loc>https://nityabhyas.in/hi/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/privacy"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/privacy"/>
+  </url>
+  <url><loc>https://nityabhyas.in/hi/railway</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/railway"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/railway"/>
+  </url>
+  <url><loc>https://nityabhyas.in/hi/ssc</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/ssc"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/ssc"/>
   </url>
   <url><loc>https://nityabhyas.in/hi/support</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/support"/>
@@ -20,9 +40,21 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/"/>
   </url>
+  <url><loc>https://nityabhyas.in/placement</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/placement"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/placement"/>
+  </url>
   <url><loc>https://nityabhyas.in/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/privacy"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/privacy"/>
+  </url>
+  <url><loc>https://nityabhyas.in/railway</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/railway"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/railway"/>
+  </url>
+  <url><loc>https://nityabhyas.in/ssc</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/ssc"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/ssc"/>
   </url>
   <url><loc>https://nityabhyas.in/support</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/support"/>
