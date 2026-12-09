@@ -434,6 +434,13 @@ p { margin: 0 0 1em; }
 /* ---------- Exam pages (/ssc, /bank, /railway, /placement) ---------- */
 .exam-head > .wrap { display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
 .exam-head .eyebrow { color: var(--on-hero-sub); }
+/* iPhone waitlist page: light button and eyebrow on the hero gradient (purple-on-purple was unreadable). */
+.iphone-head .eyebrow { color: var(--on-hero-sub); }
+.iphone-head .eyebrow::before { background: var(--on-hero-sub); }
+.iphone-head .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 24px; }
+.iphone-head .cta-note { color: var(--on-hero-sub); margin: 0; }
+.page-head a.btn--on-hero { background: #FFFFFF; color: #4E2475; }
+.page-head a.btn--on-hero:hover { filter: brightness(.94); }
 .exam-head .lead { margin-bottom: 26px; }
 .exam-head .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
 .exam-head .cta-note { color: var(--on-hero-sub); font-size: 16px; margin: 0; }

@@ -12,6 +12,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/"/>
   </url>
+  <url><loc>https://nityabhyas.in/hi/iphone</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/iphone"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/iphone"/>
+  </url>
   <url><loc>https://nityabhyas.in/hi/placement</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/placement"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/placement"/>
@@ -39,6 +43,10 @@
   <url><loc>https://nityabhyas.in/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/"/>
+  </url>
+  <url><loc>https://nityabhyas.in/iphone</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/iphone"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://nityabhyas.in/hi/iphone"/>
   </url>
   <url><loc>https://nityabhyas.in/placement</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nityabhyas.in/placement"/>

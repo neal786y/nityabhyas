@@ -11,9 +11,11 @@ Product website for **Nityabhyas**, the daily aptitude-practice app (English and
 | `support.html` | `hi/support.html` | Help & FAQ and contact (the app's support link) |
 | `privacy.html` | `hi/privacy.html` | Privacy policy (Play and the app link here: never rename) |
 | `terms.html` | `hi/terms.html` | Terms of use (the app links here: never rename) |
+| `iphone.html` | `hi/iphone.html` | iPhone waitlist (decision 115 in the app repo): explains Nityabhyas is Android-only for now and links the Google Form (https://forms.gle/6yVdJA91raiZivC49). The short links send iPhone and iPad visitors here (see below) |
 | `404.html` | – | One bilingual "not found" page for the whole site |
 | `app/index.html` | – | Short address **nityabhyas.in/app**: redirects to the Play listing (`utm_source=website`, `utm_medium=shortlink`). Used on statuses and print; not a page (skipped by `sync.py`, `noindex`) |
 | `go/<ig\|yt\|wa\|in\|college>/index.html` | – | Tracked short links (MARKETING_PLAN §6): Instagram, YouTube Shorts, WhatsApp, LinkedIn, colleges. Each sends to Play with its own `utm_source`, so Play Console shows installs per channel. For a creator, copy one to `go/c-<handle>/` and set `utm_source=creator`, `utm_medium=<handle>`. Same rules as `app/` |
+| `go/go.js` | – | Used by `app/` and every `go/*` page: Android and computers go to Play with the channel tag; iPhone and iPad go to `/iphone` (or `/hi/iphone` when the browser language is Hindi), because Play doesn't open there. Counts and stores nothing. Without JavaScript, a `<noscript>` refresh sends everyone to Play and the page shows a visible waitlist link. A new short link needs `id="play" data-site="../../"` on its Play link and `<script src="../go.js">` |
 
 Public addresses drop `.html` (`/privacy`, `/hi/terms`); GitHub Pages serves the file at both.
 
