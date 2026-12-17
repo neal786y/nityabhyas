@@ -11,7 +11,7 @@ Product website for **Nityabhyas**, the daily aptitude-practice app (English and
 | `support.html` | `hi/support.html` | Help & FAQ and contact (the app's support link) |
 | `privacy.html` | `hi/privacy.html` | Privacy policy (Play and the app link here: never rename) |
 | `terms.html` | `hi/terms.html` | Terms of use (the app links here: never rename) |
-| `iphone.html` | `hi/iphone.html` | Nityabhyas on iPhone: the App Store badge (https://apps.apple.com/in/app/nityabhyas-aptitude-practice/id6847375825), a note for people who joined the waitlist (Google Form, decision 115 in the app repo; the list is deleted after the launch email), and the Play badge for Android |
+| `iphone.html` | `hi/iphone.html` | Nityabhyas on iPhone: the App Store badge (https://apps.apple.com/in/app/nityabhyas-aptitude-practice/id6847375825) and the Play badge for Android. Was the iPhone waitlist (Google Form, decision 115) until 18 Dec 2026; nobody signed up, so the form and its privacy section were removed |
 | `404.html` | – | One bilingual "not found" page for the whole site |
 | `app/index.html` | – | Short address **nityabhyas.in/app**: redirects to the Play listing (`utm_source=website`, `utm_medium=shortlink`). iPhone and iPad go to the App Store. Used on statuses and print; not a page (skipped by `sync.py`, `noindex`) |
 | `go/<ig\|yt\|wa\|in\|college>/index.html` | – | Tracked short links (MARKETING_PLAN §6): Instagram, YouTube Shorts, WhatsApp, LinkedIn, colleges. Each sends to Play with its own `utm_source`, so Play Console shows installs per channel. For a creator, copy one to `go/c-<handle>/` and set `utm_source=creator`, `utm_medium=<handle>`. Same rules as `app/` |
