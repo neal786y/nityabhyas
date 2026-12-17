@@ -174,6 +174,11 @@ p { margin: 0 0 1em; }
 .play-badge { display: inline-block; line-height: 0; border-radius: 12px; transition: transform .15s ease; }
 .play-badge:hover { transform: translateY(-2px); }
 .play-badge img { height: 72px; width: auto; } /* Google's official badge; its transparent padding is part of the artwork */
+/* Google Play and App Store badges side by side. Apple's badge has no padding: 48 px matches the visible height of Google's. */
+.store-badges { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.as-badge { display: inline-block; line-height: 0; border-radius: 9px; margin: 12px 0; transition: transform .15s ease; }
+.as-badge:hover { transform: translateY(-2px); }
+.as-badge img { height: 48px; width: auto; }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; background: var(--hero); color: var(--on-hero); overflow: hidden; isolation: isolate; }

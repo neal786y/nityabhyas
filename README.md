@@ -11,13 +11,16 @@ Product website for **Nityabhyas**, the daily aptitude-practice app (English and
 | `support.html` | `hi/support.html` | Help & FAQ and contact (the app's support link) |
 | `privacy.html` | `hi/privacy.html` | Privacy policy (Play and the app link here: never rename) |
 | `terms.html` | `hi/terms.html` | Terms of use (the app links here: never rename) |
-| `iphone.html` | `hi/iphone.html` | iPhone waitlist (decision 115 in the app repo): explains Nityabhyas is Android-only for now and links the Google Form (https://forms.gle/6yVdJA91raiZivC49). The short links send iPhone and iPad visitors here (see below) |
+| `iphone.html` | `hi/iphone.html` | Nityabhyas on iPhone: the App Store badge (https://apps.apple.com/in/app/nityabhyas-aptitude-practice/id6847375825), a note for people who joined the waitlist (Google Form, decision 115 in the app repo; the list is deleted after the launch email), and the Play badge for Android |
 | `404.html` | – | One bilingual "not found" page for the whole site |
-| `app/index.html` | – | Short address **nityabhyas.in/app**: redirects to the Play listing (`utm_source=website`, `utm_medium=shortlink`). Used on statuses and print; not a page (skipped by `sync.py`, `noindex`) |
+| `app/index.html` | – | Short address **nityabhyas.in/app**: redirects to the Play listing (`utm_source=website`, `utm_medium=shortlink`). iPhone and iPad go to the App Store. Used on statuses and print; not a page (skipped by `sync.py`, `noindex`) |
 | `go/<ig\|yt\|wa\|in\|college>/index.html` | – | Tracked short links (MARKETING_PLAN §6): Instagram, YouTube Shorts, WhatsApp, LinkedIn, colleges. Each sends to Play with its own `utm_source`, so Play Console shows installs per channel. For a creator, copy one to `go/c-<handle>/` and set `utm_source=creator`, `utm_medium=<handle>`. Same rules as `app/` |
-| `go/go.js` | – | Used by `app/` and every `go/*` page: Android and computers go to Play with the channel tag; iPhone and iPad go to `/iphone` (or `/hi/iphone` when the browser language is Hindi), because Play doesn't open there. Counts and stores nothing. Without JavaScript, a `<noscript>` refresh sends everyone to Play and the page shows a visible waitlist link. A new short link needs `id="play" data-site="../../"` on its Play link and `<script src="../go.js">` |
+| `go/go.js` | – | Used by `app/` and every `go/*` page: Android and computers go to Play with the channel tag; iPhone and iPad go to the App Store, because Play doesn't open there. Counts and stores nothing. Without JavaScript, a `<noscript>` refresh sends everyone to Play and the page shows a visible App Store link. A new short link needs `id="play"` on its Play link and `<script src="../go.js">` |
 
 Public addresses drop `.html` (`/privacy`, `/hi/terms`); GitHub Pages serves the file at both.
+
+## Store badges
+Pages show Google's Play badge and Apple's "Download on the App Store" badge side by side (`<span class="store-badges">`; Apple's badge from developer.apple.com, `images/app-store-badge.svg`, English on both languages). On iPhone and iPad, `script.js` points the text buttons that go to Play (header, pricing) to the App Store instead.
 
 ## Design
 The app's design system (Rozabhyas repo, `docs/DESIGN.md`): the *Jamun* palette in light and the designed dark set, Mukta (self-hosted in `fonts/`, Latin + Devanagari), flat cards with 1 px borders, purple for action, apricot only for rewards, green/red never decorative. All tokens are at the top of `styles.css`.

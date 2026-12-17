@@ -19,6 +19,15 @@
   });
   sync();
 
+  // On iPhone and iPad Google Play doesn't open: the text buttons that point to Play (header, pricing) go to the
+  // App Store instead. The store badges stay as they are, side by side.
+  var ua = navigator.userAgent || "";
+  if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) {
+    document.querySelectorAll('a[href^="https://play.google.com/"]').forEach(function (a) {
+      if (!a.closest(".store-badges")) { a.href = "https://apps.apple.com/in/app/nityabhyas-aptitude-practice/id6847375825"; }
+    });
+  }
+
   // Sections fade in once as they scroll into view.
   var items = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
