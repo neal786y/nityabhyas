@@ -133,6 +133,10 @@ p { margin: 0 0 1em; }
 .nav a:hover, .nav a[aria-current="page"] { background: var(--tint); color: var(--link); }
 .nav a.nav-cta { background: var(--btn); color: var(--btn-text); padding: 0 18px; margin-left: 8px; font-weight: 700; }
 .nav a.nav-cta:hover { filter: brightness(1.08); }
+.nav-stores { display: inline-flex; gap: 8px; margin-left: 8px; }
+.nav a.nav-store { display: inline-flex; align-items: center; justify-content: center; width: 48px; min-width: 48px; height: 48px; min-height: 48px; padding: 0; border-radius: 999px; background: var(--btn); color: var(--btn-text); }
+.nav a.nav-store:hover { filter: brightness(1.08); }
+.nav-store svg { width: 22px; height: 22px; }
 .tools { display: flex; align-items: center; gap: 6px; }
 .lang-switch { display: inline-flex; border: 1px solid var(--border); border-radius: var(--radius-pill); padding: 3px; background: var(--surface); }
 .lang-switch a, .lang-switch span { min-width: 44px; min-height: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--radius-pill); text-decoration: none; font-weight: 700; font-size: 15px; color: var(--muted); padding: 0 10px; }

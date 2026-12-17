@@ -19,21 +19,33 @@
   });
   sync();
 
-  // "Get the app" and the pricing buttons point to Google Play. On iPhone and iPad they go to the App Store instead
-  // (Play doesn't open there). On a computer they scroll to the two store badges (on pages without badges, to
-  // the home page's), so Mac and PC visitors can pick their phone's store. Android keeps Play. The badges
-  // themselves never change.
+  // "Get the app" (header) and the pricing buttons point to Google Play. iPhone and iPad: they go to the App Store
+  // (Play doesn't open there). Android: Play. Computers: the header button becomes two icon buttons, Android
+  // (Google Play) and Apple (App Store), and the pricing buttons open the "Get Nityabhyas" page (/app) with both
+  // badges. No scrolling. The store badges themselves never change.
+  var AS = "https://apps.apple.com/in/app/nityabhyas-aptitude-practice/id6847375825";
   var ua = navigator.userAgent || "";
   var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
   var android = /Android/.test(ua);
   if (!android) {
-    var badges = document.querySelector(".store-badges");
     var brand = document.querySelector(".site-header a.brand");
-    if (badges && !badges.id) { badges.id = "get-app"; }
-    var target = ios ? "https://apps.apple.com/in/app/nityabhyas-aptitude-practice/id6847375825"
-      : (badges ? "#get-app" : (brand ? brand.getAttribute("href") : "./") + "#get-app");
+    var site = (brand ? brand.getAttribute("href") : "./").replace(/hi\/$/, "");
     document.querySelectorAll('a[href^="https://play.google.com/"]').forEach(function (a) {
-      if (!a.closest(".store-badges")) { a.href = target; }
+      if (a.closest(".store-badges")) return;
+      if (ios) { a.href = AS; return; }
+      if (a.classList.contains("nav-cta")) {
+        var hi = document.documentElement.lang === "hi";
+        var icons = document.createElement("span");
+        icons.className = "nav-stores";
+        icons.innerHTML =
+          '<a class="nav-store" href="' + a.href + '" aria-label="' + (hi ? "Android ऐप, Google Play पर" : "Android app on Google Play") + '" title="' + (hi ? "Android ऐप, Google Play पर" : "Android app on Google Play") + '">' +
+          '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.6 9.48l1.84-3.18a.63.63 0 0 0-.26-.85.64.64 0 0 0-.83.22l-1.88 3.24a11.4 11.4 0 0 0-8.94 0L5.65 5.67a.64.64 0 0 0-.87-.2.63.63 0 0 0-.22.83L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52ZM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Z"/></svg></a>' +
+          '<a class="nav-store" href="' + AS + '" aria-label="' + (hi ? "iPhone ऐप, App Store पर" : "iPhone app on the App Store") + '" title="' + (hi ? "iPhone ऐप, App Store पर" : "iPhone app on the App Store") + '">' +
+          '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1ZM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5Z"/></svg></a>';
+        a.replaceWith(icons);
+      } else {
+        a.href = site + "app/";
+      }
     });
   }
 
