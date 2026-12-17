@@ -486,3 +486,11 @@ p { margin: 0 0 1em; }
 .exam-more { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; min-height: 44px; font-weight: 700; color: var(--link); text-decoration: none; }
 .exam-more svg { width: 18px; height: 18px; transition: transform .2s; }
 .exam-more:hover svg { transform: translateX(3px); }
+
+/* Short links (app/, go/*): the "Get Nityabhyas" page computers see; phones go straight to their store */
+.getapp { max-width: 560px; margin: 0 auto; padding: 56px var(--gutter, 20px) 40px; text-align: center; }
+.getapp-logo { display: block; margin: 0 auto; width: 96px; height: 96px; border-radius: 22px; }
+.getapp h1 { margin: 16px 0 8px; }
+.getapp p { margin: 8px 0; }
+.getapp .store-badges { justify-content: center; margin-top: 16px; }
+.getapp-more { margin-top: 24px; }

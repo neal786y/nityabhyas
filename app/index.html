@@ -1,19 +1,29 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <!-- Short address nityabhyas.in/app for posters, statuses and anything people type: sends to the Play listing.
-       Not a site page: tools/sync.py skips this folder (no shared blocks, not in the sitemap). -->
+  <!-- Short address nityabhyas.in/app for posters, statuses and anything people type: Android goes to the Play listing.
+       Not a site page: tools/sync.py skips this folder (no shared blocks, not in the sitemap).
+       Smart link (like ankoo.in/ankoo): Android goes straight to Google Play with this link's install tag, iPhone and
+       iPad straight to the App Store (campaign token ct=website), computers stay on this page and see both badges.
+       No cookies, no analytics. Not a site page: tools/sync.py skips it (no shared blocks, not in the sitemap). -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex">
-  <noscript><meta http-equiv="refresh" content="0; url=https://play.google.com/store/apps/details?id=com.neal786y.nityabhyas&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dshortlink%26utm_campaign%3Dlaunch"></noscript>
-  <link rel="canonical" href="https://play.google.com/store/apps/details?id=com.neal786y.nityabhyas">
-  <title>Nityabhyas on Google Play</title>
+  <title>Get Nityabhyas – aptitude practice for SSC, bank, railway and placement exams</title>
+  <link rel="icon" href="../images/app_logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css?v=1.4">
 </head>
 <body>
-  <p><a id="play" data-site="../" href="https://play.google.com/store/apps/details?id=com.neal786y.nityabhyas&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dshortlink%26utm_campaign%3Dlaunch">Open Nityabhyas on Google Play</a> · <a lang="hi" href="https://play.google.com/store/apps/details?id=com.neal786y.nityabhyas&amp;hl=hi&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dshortlink%26utm_campaign%3Dlaunch">Google Play पर खोलें</a></p>
-  <p>On iPhone? <a href="https://apps.apple.com/in/app/nityabhyas-aptitude-practice/id6847375825">Download on the App Store</a> · <a lang="hi" href="https://apps.apple.com/in/app/nityabhyas-aptitude-practice/id6847375825">App Store से डाउनलोड करें</a></p>
+  <main class="getapp">
+    <img class="getapp-logo" src="../images/app_logo.svg" alt="" width="96" height="96">
+    <h1>Get Nityabhyas</h1>
+    <p>15 minutes of aptitude practice a day for SSC, banking, railway and placement exams. English or Hindi, works offline.</p>
+    <p lang="hi">SSC, बैंक, रेलवे और प्लेसमेंट परीक्षाओं के लिए रोज़ 15 मिनट का एप्टीट्यूड अभ्यास। हिंदी या अंग्रेज़ी में, बिना इंटरनेट भी।</p><!-- TODO-HI-REVIEW -->
+    <span class="store-badges"><a id="play" class="play-badge" href="https://play.google.com/store/apps/details?id=com.neal786y.nityabhyas&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dshortlink%26utm_campaign%3Dlaunch"><img src="../images/google-play-badge.png" alt="Get it on Google Play" width="646" height="250"></a><a id="appstore" class="as-badge" href="https://apps.apple.com/in/app/nityabhyas-aptitude-practice/id6847375825?ct=website&amp;mt=8"><img src="../images/app-store-badge.svg" alt="Download on the App Store" width="120" height="40"></a></span>
+    <p class="getapp-more"><a href="../">More about Nityabhyas</a> · <a lang="hi" href="../hi/">हिंदी में जानें</a></p>
+  </main>
   <script src="../go/go.js"></script>
 </body>
 </html>
