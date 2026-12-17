@@ -19,12 +19,21 @@
   });
   sync();
 
-  // On iPhone and iPad Google Play doesn't open: the text buttons that point to Play (header, pricing) go to the
-  // App Store instead. The store badges stay as they are, side by side.
+  // "Get the app" and the pricing buttons point to Google Play. On iPhone and iPad they go to the App Store instead
+  // (Play doesn't open there). On a computer they scroll to the two store badges (on pages without badges, to
+  // the home page's), so Mac and PC visitors can pick their phone's store. Android keeps Play. The badges
+  // themselves never change.
   var ua = navigator.userAgent || "";
-  if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) {
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/.test(ua);
+  if (!android) {
+    var badges = document.querySelector(".store-badges");
+    var brand = document.querySelector(".site-header a.brand");
+    if (badges && !badges.id) { badges.id = "get-app"; }
+    var target = ios ? "https://apps.apple.com/in/app/nityabhyas-aptitude-practice/id6847375825"
+      : (badges ? "#get-app" : (brand ? brand.getAttribute("href") : "./") + "#get-app");
     document.querySelectorAll('a[href^="https://play.google.com/"]').forEach(function (a) {
-      if (!a.closest(".store-badges")) { a.href = "https://apps.apple.com/in/app/nityabhyas-aptitude-practice/id6847375825"; }
+      if (!a.closest(".store-badges")) { a.href = target; }
     });
   }
 

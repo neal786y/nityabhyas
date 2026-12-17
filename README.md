@@ -20,7 +20,7 @@ Product website for **Nityabhyas**, the daily aptitude-practice app (English and
 Public addresses drop `.html` (`/privacy`, `/hi/terms`); GitHub Pages serves the file at both.
 
 ## Store badges
-Pages show Google's Play badge and Apple's "Download on the App Store" badge side by side (`<span class="store-badges">`; Apple's badge from developer.apple.com, `images/app-store-badge.svg`, English on both languages). On iPhone and iPad, `script.js` points the text buttons that go to Play (header, pricing) to the App Store instead.
+Pages show Google's Play badge and Apple's "Download on the App Store" badge side by side (`<span class="store-badges">`; Apple's badge from developer.apple.com, `images/app-store-badge.svg`, English on both languages). `script.js` changes the text buttons that go to Play (header "Get the app", pricing): on iPhone and iPad they go to the App Store, on computers they scroll to the store badges (`#get-app`, the home page's on pages without badges); Android keeps Play.
 
 ## Design
 The app's design system (Rozabhyas repo, `docs/DESIGN.md`): the *Jamun* palette in light and the designed dark set, Mukta (self-hosted in `fonts/`, Latin + Devanagari), flat cards with 1 px borders, purple for action, apricot only for rewards, green/red never decorative. All tokens are at the top of `styles.css`.
